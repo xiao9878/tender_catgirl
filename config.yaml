@@ -1,0 +1,30 @@
+app:
+  name: tenderCatgirl
+  port: 8080
+log:
+  level: debug
+  max_size: 100
+  max_age: 30
+  max_backups: 10
+llm:
+  model_type: ark
+  deepseek:
+    model: deepseek-reasoner
+    api_key: xxx
+    base_url: https://api.deepseek.com/
+  ollama:
+    model: ollama-reasoner
+    base_url: http://localhost:11434
+    api_key: xxx
+  ark:
+    model: deepseek-v3.1
+    api_key: xxx
+    base_url: https://ark.cn-beijing.volces.com/api/v3/
+
+db:
+  driver: milvus
+  host: 192.168.198.128
+  port: 19530
+  username:
+  password:
+  dbname: myapp
